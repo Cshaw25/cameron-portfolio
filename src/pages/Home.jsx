@@ -176,7 +176,7 @@ function Home() {
                 <div className="education-header">
                   <FontAwesomeIcon icon={faArrowRight} className='education-arrow'/>
                   <span className="school-name">Georgia Tech</span>
-                  <span className="school-date">Jan 2027 — May 2028</span>
+                  <span className="school-date">Jan 2027 — May 2029</span>
                 </div>
                 <div className="education-details">
                   <span className="degree">M.S. in Computer Science</span>
