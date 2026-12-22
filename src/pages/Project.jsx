@@ -26,14 +26,12 @@ const projects = [
     date: "In Progress",
     live: null,
     desc: [
-      "Full stack student marketplace platform (think Fiverr) for college campuses",
-      "Students post side hustle services like tutoring, braiding, homework help, etc...",
-      "Built for scale, clean UI specifically tailored for college entrepreneurs.",
+      "Full stack marketplace platform (think Fiverr) with a twist",
+      "People can post side hustle services like Art, braiding, cutting hair help, etc...",
       "Building a Java/Spring Boot backend across service domains: Bookings, Feed, Profiles, Availability, Payments, and Dispute Resolution using REST controllers, JPA entities, and DTO-based request/response layers to keep API contracts decoupled from persistence.",
       "Implementing layered security and validation: ownership-based authorization at the service layer, token verification via GCP Identity Platform, input validation, and GCP Cloud Armor for request-level filtering.",
-      "Planning to Integrate Stripe Connect to handle split payments between customers and service providers, using a delayed-capture model (funds authorized at booking, captured after service completion) to support fair refunds and dispute resolution.",
-      "Planning an AI-assisted dispute classification system that automatically labels reported issues (customer fault, provider fault, no-show, billing error) to speed up manual review and support consistent resolution outcomes."
-
+      "Built and deployed an LLM dispute-classification microservice for UniRee (Python, FastAPI, Gemini on Vertex AI), containerized with Docker and shipped to Cloud Run via Cloud Build, with 100% safety recall. ",
+      "Planning to Integrate Stripe Connect to handle split payments between customers and service providers, using a delayed-capture model (funds authorized at booking, captured after service completion) to support fair refunds and dispute resolution."
     ],
     tools: ["React", "Java", "SpringBoot", "MySQL", "GCP"]
   },
@@ -41,7 +39,7 @@ const projects = [
     title: "TSU TIPS",
     image: `${import.meta.env.BASE_URL}TSU-TIPS.png`,
     date: "2024",
-    live: "https://cshaw25.github.io/TSU-TIPS-GDG-/frontend/templates/login.html",
+    // live: "https://github.com/Cshaw25/TSU-TIPS-GDG-",
     desc: [
       "Full stack web app allowing upperclassmen to share campus guidance with new students",
       "Built responsive mobile-optimized interfaces with custom CSS animations",

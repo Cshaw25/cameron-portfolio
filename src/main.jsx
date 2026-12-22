@@ -5,7 +5,7 @@ import App from './App.jsx'
 
 
 // run app in dev mode - edit (npm run dev)
-//  deploy - push changes to git hub (npm run build > npm run deploy)
+//  deploy - push to git hub > (npm run build > npm run deploy)
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />

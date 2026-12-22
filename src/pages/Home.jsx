@@ -137,11 +137,11 @@ function Home() {
                 </div>
                 <div className= "project">
                   <div className="project-name">UniRee</div>
-                  <p> I'm building a full stack student marketplace platform, allowing student entrepreneurs to post and allow students to book appointments for a variety of businesses. <span className='highlight'>In progress</span></p>
+                  <p> I'm building a full stack marketplace platform, allowing entrepreneurs to post and allow people to book appointments for a variety of businesses. <span className='highlight'>In progress</span></p>
                 </div>
                 <div className= "project">
                   <div className="project-name">TSU-TIPS</div>
-                  <p>Full stack web app for upperclassmen to share campus guidance with new students.Live at <a href="https://cshaw25.github.io/TSU-TIPS-GDG-/frontend/templates/login.html" target="_blank" rel="noreferrer" className='project-link'>cshaw25.github.io/TSU-TIPS-GDG  <FontAwesomeIcon icon={faArrowUpRightFromSquare} size="xs"/></a> </p>
+                  <p>Full stack web app for upperclassmen to share campus guidance with new students.Github at <a href="https://github.com/Cshaw25/TSU-TIPS-GDG-" target="_blank" rel="noreferrer" className='project-link'>cshaw25.github.io/TSU-TIPS-GDG  <FontAwesomeIcon icon={faArrowUpRightFromSquare} size="xs"/></a> </p>
                 </div>
                 <div className= "project">
                   <div className="project-name">JPMorgan Simulation</div>
